@@ -1,0 +1,13 @@
+Create 4 BigQuery datasets with the following naming convention:
+1) RAW_Meta
+2) RAW_GoogleAds
+3) RAW_GoogleAnalytics
+4) RAW_ShoppingBackend
+
+Use BigQuery MCP to create these datasets with:
+- Location: US region
+- Standard BigQuery configuration
+- Default Time Travel retention (7 days)
+
+Verify all datasets are created successfully and provide their details.
+

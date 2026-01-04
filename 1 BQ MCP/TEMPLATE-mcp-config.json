@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "bigquery-YOUR_PROJECT_NAME": {
+      "command": "/bin/bash",
+      "args": [
+        "/ABSOLUTE/PATH/TO/YOUR/PROJECT/BQ MCP/toolbox-wrapper.sh"
+      ],
+      "env": {
+        "BIGQUERY_PROJECT": "your-gcp-project-id",
+        "GOOGLE_APPLICATION_CREDENTIALS": "/ABSOLUTE/PATH/TO/YOUR/PROJECT/BQ MCP/your-credentials.json"
+      }
+    }
+  }
+}
+

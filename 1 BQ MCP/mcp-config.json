@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "bigquery-tynor": {
+      "command": "/bin/bash",
+      "args": [
+        "${workspaceFolder}/BQ MCP/toolbox-wrapper.sh"
+      ],
+      "env": {
+        "BIGQUERY_PROJECT": "tynor-481211",
+        "GOOGLE_APPLICATION_CREDENTIALS": "${workspaceFolder}/BQ MCP/tynor-481211-2bfd5aa73b62.json"
+      }
+    }
+  }
+}
+

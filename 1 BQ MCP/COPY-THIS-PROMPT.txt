@@ -1,0 +1,61 @@
+================================================================================
+   BIGQUERY MCP SETUP - SINGLE PROMPT FOR NEW PROJECTS
+================================================================================
+
+Copy this entire prompt and replace values in [BRACKETS]:
+
+--------------------------------------------------------------------------------
+
+Set up BigQuery MCP for my new project.
+
+PROJECT INFO:
+- Project Name: [YOUR_PROJECT_NAME]
+- Service Account JSON: [PATH_TO_JSON_FILE]
+- Project Folder: [PATH_TO_PROJECT_FOLDER]
+- Copy toolbox from: [PATH_TO_EXISTING_TOOLBOX or "download fresh"]
+
+TASKS:
+1. Create "BQ MCP" folder in project directory
+2. Copy/setup toolbox binary (86MB) and make executable
+3. Copy service account JSON to BQ MCP folder
+4. Create toolbox-wrapper.sh with correct project ID and paths
+5. Create .gitignore (exclude *.json, toolbox, *.log)
+6. Create restart-mcp.sh helper script
+7. Update ~/.cursor/mcp.json with new server "bigquery-[PROJECT_NAME]"
+8. Create project README.md with setup details
+9. Remove macOS quarantine from toolbox: xattr -cr toolbox
+10. Kill existing toolbox processes and provide restart instructions
+
+Use the Tynor BQ MCP setup as reference template.
+
+--------------------------------------------------------------------------------
+
+AFTER AI COMPLETES SETUP:
+1. pkill -9 -f toolbox
+2. Quit Cursor completely (Cmd+Q)
+3. Restart Cursor
+4. Verify MCP server is connected
+
+================================================================================
+
+EXAMPLE FILLED OUT:
+
+Set up BigQuery MCP for my new project.
+
+PROJECT INFO:
+- Project Name: EcommerceAnalytics
+- Service Account JSON: ~/Downloads/ecommerce-sa-key.json
+- Project Folder: ~/Projects/EcommerceAnalytics
+- Copy toolbox from: ~/Projects/Tynor/BQ MCP/toolbox
+
+TASKS:
+[...rest of prompt same as above...]
+
+================================================================================
+
+EVEN SIMPLER (if you have JSON file attached):
+
+@your-service-account.json - Set up BigQuery MCP using Tynor setup as template. Project folder: [PATH_TO_PROJECT]
+
+================================================================================
+

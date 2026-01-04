@@ -1,0 +1,11 @@
+# Service account credentials - DO NOT COMMIT
+*.json
+!mcp-config.json
+!TEMPLATE-mcp-config.json
+
+# Toolbox binary - large file, download separately
+toolbox
+
+# Log files
+*.log
+

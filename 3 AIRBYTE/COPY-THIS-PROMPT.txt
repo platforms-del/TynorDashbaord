@@ -1,0 +1,59 @@
+================================================================================
+   AIRBYTE MCP SETUP - SINGLE PROMPT FOR NEW PROJECTS
+================================================================================
+
+Copy this entire prompt and replace values in [BRACKETS]:
+
+--------------------------------------------------------------------------------
+
+Set up Airbyte MCP (fast-pyairbyte) for my new project.
+
+PROJECT INFO:
+- Project Name: [YOUR_PROJECT_NAME]
+- Project Folder: [PATH_TO_PROJECT_FOLDER]
+- OpenAI API Key: [YOUR_OPENAI_API_KEY or "will add manually"]
+
+TASKS:
+1. Create "3 AIRBYTE" folder in project directory
+2. Create mcp-config.json with fast-pyairbyte server configuration
+3. Create README.md with setup instructions and documentation
+4. Create QUICK-SETUP-PROMPT.md for future setups
+5. Create COPY-THIS-PROMPT.txt (this file template)
+6. Update ~/.cursor/mcp.json with new server "fast-pyairbyte"
+7. Include OpenAI API key placeholder in configuration
+8. Add security notes and troubleshooting sections
+9. Provide restart instructions
+
+Use the Tynor 3 AIRBYTE setup as reference template.
+
+--------------------------------------------------------------------------------
+
+AFTER AI COMPLETES SETUP:
+1. Add your OpenAI API key to ~/.cursor/mcp.json
+2. Quit Cursor completely (Cmd+Q)
+3. Restart Cursor
+4. Verify MCP server is connected
+5. Test with: "Create a pipeline to sync data from PostgreSQL to BigQuery"
+
+================================================================================
+
+EXAMPLE FILLED OUT:
+
+Set up Airbyte MCP (fast-pyairbyte) for my new project.
+
+PROJECT INFO:
+- Project Name: DataPipeline
+- Project Folder: ~/Projects/DataPipeline
+- OpenAI API Key: sk-... (will add manually)
+
+TASKS:
+[...rest of prompt same as above...]
+
+================================================================================
+
+EVEN SIMPLER (if you have existing setup to reference):
+
+@Tynor/3 AIRBYTE - Set up Airbyte MCP using this setup as template. Project folder: [PATH_TO_PROJECT]
+
+================================================================================
+
